@@ -1,3 +1,5 @@
-1. [2621] Sleep
-2. [2623] Memoize
-3. [2624] Snail Traversal
+1. [2621] Sleep (easy)
+2. [2623] Memoize (med)
+3. [2624] Snail Traversal (med)
+4. [2722] Join Two Arrays by ID (med)
+5. [2629] Function Composition (easy)
