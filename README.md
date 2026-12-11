@@ -3,3 +3,4 @@
 3. [2624] Snail Traversal (med)
 4. [2722] Join Two Arrays by ID (med)
 5. [2629] Function Composition (easy)
+6. [2619] Array Prototype Last (easy)
